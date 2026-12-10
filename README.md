@@ -24,11 +24,13 @@ See your total hours, a live counter and the exact time your full or half day en
 
 - [What is Logix?](#what-is-logix)
 - [Features](#features)
+- [Keka effective hours vs gross hours](#keka-effective-hours-vs-gross-hours)
 - [How to calculate your Keka hours](#how-to-calculate-your-keka-hours)
 - [Who it's for](#who-its-for)
 - [Privacy](#privacy)
 - [FAQ](#faq)
 - [What's new](#whats-new)
+- [Logix website](#logix-website)
 - [Support the project](#support-the-project)
 - [Credits](#credits)
 
@@ -45,6 +47,8 @@ Logix does that math for you. Open your Keka attendance page, click the Logix ic
 - The **exact time your full, half or partial day wraps up**
 - **Break time used** and any **pending remote time**
 
+*Also searched as: Keka hours calculator, Keka logout time calculator, Keka effective hours calculator, Keka attendance calculator.*
+
 ## Features
 
 | Feature | What it does |
@@ -57,6 +61,26 @@ Logix does that math for you. Open your Keka attendance page, click the Logix ic
 | 🍱 **Break deduction** | Set your default break once and Logix subtracts it automatically. |
 | 🎨 **Matches your Keka theme** | Follows your portal's theme colour (Purple, Blue, Pink, Green, Orange) and light or dark mode. |
 | 🔒 **Private by design** | Runs entirely in your browser. No login, no account, no data collected. |
+
+## Keka effective hours vs gross hours
+
+Keka's attendance log shows **gross hours** and **effective hours**, but not when you can actually log off. Here is what each number means, and how Logix uses them.
+
+| Term | Meaning | In Logix |
+|---|---|---|
+| **Effective hours** | Time actually clocked in: the sum of every in-to-out punch pair. | The big live counter, shown as *Effective time* |
+| **Gross hours** | From first punch in to last punch out (or to now), breaks included. | *Total time* |
+| **Break time** | Gaps between an out punch and the next in punch, such as lunch. | *Break used* |
+
+### How your Keka logout time is calculated
+
+Your day ends when your **effective hours reach your target** (by default 8h for a full day, 4h for a half day and 2h for a partial day). Every break pushes the end time later:
+
+```
+logout time = first punch in + target hours + breaks taken
+```
+
+**Example:** first punch 10:15 AM + 8h target + 49m of breaks = **full day wrapping up at 7:04 PM**.
 
 ## How to calculate your Keka hours
 
@@ -91,9 +115,21 @@ Install Logix, open your Keka attendance page and click the Logix icon. It reads
 </details>
 
 <details>
+<summary><b>What is effective hours in Keka?</b></summary>
+
+Effective hours is the time you were actually clocked in on Keka: the total of every in-to-out punch pair, with breaks left out. Logix shows it as a live counter and measures your day target against it.
+</details>
+
+<details>
+<summary><b>What is the difference between gross hours and effective hours in Keka?</b></summary>
+
+Gross hours runs from your first punch in to your last punch out (or to now), breaks included. Effective hours counts only the time between in and out punches. The difference is your break time. Logix shows all three: Total time (gross), Effective time and Break used.
+</details>
+
+<details>
 <summary><b>How do I find my Keka log-off time?</b></summary>
 
-Logix shows it directly, for example *"Full day wrapping up at 7:04 PM!"*. Switch between Full Day, Half Day and Partial Day to see each target.
+Your logout time is your first punch in, plus your target hours, plus all the breaks you have taken. Logix calculates it for you and shows it directly, for example *"Full day wrapping up at 7:04 PM!"*. Switch between Full Day, Half Day and Partial Day to see each target.
 </details>
 
 <details>
@@ -132,6 +168,10 @@ No. Logix is an independent tool and is not affiliated with or endorsed by Keka 
 
 - **Pending remote clock-ins:** time awaiting approval in Keka can now count toward total hours and wrap-up time (toggle in Settings).
 - **Automatic theme matching:** Logix follows your Keka portal's theme colour and light or dark mode.
+
+## Logix website
+
+Full feature tour, a live demo of the Logix panel and the complete FAQ: **[itsdilpesh.github.io/logix](https://itsdilpesh.github.io/logix/)**
 
 ## Support the project
 
